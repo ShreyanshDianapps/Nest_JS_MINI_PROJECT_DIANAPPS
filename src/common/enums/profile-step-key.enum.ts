@@ -1,0 +1,6 @@
+export enum ProfileStepKey {
+  BASIC_INFO = 'BASIC_INFO',
+  CONTACT = 'CONTACT',
+  EMPLOYMENT = 'EMPLOYMENT',
+  PREFERENCES = 'PREFERENCES',
+}
